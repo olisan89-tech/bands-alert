@@ -154,5 +154,18 @@
     "city": "Lake Worth",
     "state": "FL",
     "url": "https://www.ticketweb.com/event/in-her-own-words-fine-propaganda-tickets/15052523"
+  },
+  "domdolla|2026-12-31|miami": {
+    "firstSeen": "2026-11-05T19:30:19.196Z",
+    "source": "ticketmaster",
+    "id": "Z7r9jZ1AAAvbz",
+    "artistQuery": "Dom Dolla",
+    "eventName": "Dom Dolla",
+    "date": "2026-12-31",
+    "time": "21:00:00",
+    "venueName": "Factory Town",
+    "city": "Miami",
+    "state": "FL",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAvbz"
   }
 }

@@ -167,5 +167,18 @@
     "city": "Miami",
     "state": "FL",
     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAvbz"
+  },
+  "her|2027-04-14|sunrise": {
+    "firstSeen": "2026-11-19T01:50:11.036Z",
+    "source": "ticketmaster",
+    "id": "vvG1VZ_95XUsI7",
+    "artistQuery": "H.E.R.",
+    "eventName": "Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Experience",
+    "date": "2027-04-14",
+    "time": "19:30:00",
+    "venueName": "Amerant Bank Arena ",
+    "city": "Sunrise",
+    "state": "FL",
+    "url": "https://seatgeek.com/jhene-aiko-tickets/sunrise-florida-amerant-bank-arena-2027-04-14-7-30-pm/concert/18760709"
   }
 }

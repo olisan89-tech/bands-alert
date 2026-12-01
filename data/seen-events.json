@@ -180,5 +180,18 @@
     "city": "Sunrise",
     "state": "FL",
     "url": "https://seatgeek.com/jhene-aiko-tickets/sunrise-florida-amerant-bank-arena-2027-04-14-7-30-pm/concert/18760709"
+  },
+  "thesponges|2027-04-16|ftlauderdale": {
+    "firstSeen": "2026-12-01T18:39:32.705Z",
+    "source": "ticketmaster",
+    "id": "vvG1VZ_9NYIyzU",
+    "artistQuery": "The Sponges",
+    "eventName": "Our Lady Peace",
+    "date": "2027-04-16",
+    "time": "19:30:00",
+    "venueName": "Culture Room",
+    "city": "Ft Lauderdale",
+    "state": "FL",
+    "url": "https://www.ticketmaster.com/our-lady-peace-ft-lauderdale-florida-04-16-2027/event/0D006578F0A39E36"
   }
 }

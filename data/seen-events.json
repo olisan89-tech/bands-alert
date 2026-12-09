@@ -193,5 +193,31 @@
     "city": "Ft Lauderdale",
     "state": "FL",
     "url": "https://www.ticketmaster.com/our-lady-peace-ft-lauderdale-florida-04-16-2027/event/0D006578F0A39E36"
+  },
+  "steelpulse|2027-04-30|ftlauderdale": {
+    "firstSeen": "2026-12-09T22:04:01.358Z",
+    "source": "ticketmaster",
+    "id": "vvG1VZ_bruOKj_",
+    "artistQuery": "Steel Pulse",
+    "eventName": "Steel Pulse - Reggae Against Racism Tour",
+    "date": "2027-04-30",
+    "time": "19:30:00",
+    "venueName": "Culture Room",
+    "city": "Ft Lauderdale",
+    "state": "FL",
+    "url": "https://www.ticketmaster.com/steel-pulse-reggae-against-racism-tour-ft-lauderdale-florida-04-30-2027/event/0D0065878D813719"
+  },
+  "steelpulse|2027-05-01|ftlauderdale": {
+    "firstSeen": "2026-12-09T22:04:01.358Z",
+    "source": "ticketmaster",
+    "id": "vvG1VZ_br2nSlT",
+    "artistQuery": "Steel Pulse",
+    "eventName": "Steel Pulse - Reggae Against Racism Tour",
+    "date": "2027-05-01",
+    "time": "19:30:00",
+    "venueName": "Culture Room",
+    "city": "Ft Lauderdale",
+    "state": "FL",
+    "url": "https://www.ticketmaster.com/steel-pulse-reggae-against-racism-tour-ft-lauderdale-florida-05-01-2027/event/0D0065878FAB3AFF"
   }
 }
